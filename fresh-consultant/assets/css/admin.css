@@ -1,0 +1,90 @@
+/* Meta box styles for the Pelatihan editor. */
+.fc-field {
+	margin: 0 0 16px;
+}
+
+.fc-field label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.fc-field__help {
+	display: block;
+	margin-top: 4px;
+	color: #646970;
+	font-size: 12px;
+	font-style: italic;
+}
+
+.fc-repeater {
+	margin: 22px 0 8px;
+	padding: 16px 18px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fbfbfc;
+}
+
+.fc-repeater h3 {
+	margin: 0 0 4px;
+}
+
+.fc-repeater__rows:empty {
+	display: none;
+}
+
+.fc-group {
+	margin-bottom: 12px;
+	padding: 12px;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	background: #fff;
+}
+
+.fc-group__head {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	margin-bottom: 8px;
+}
+
+.fc-group__items {
+	display: grid;
+	gap: 6px;
+	margin-bottom: 8px;
+}
+
+.fc-item,
+.fc-schedule-row {
+	display: grid;
+	grid-template-columns: 1fr 90px 28px;
+	gap: 8px;
+	align-items: center;
+}
+
+.fc-schedule-row {
+	grid-template-columns: 1fr 1fr 1fr 28px;
+	margin-bottom: 8px;
+}
+
+.fc-item input,
+.fc-schedule-row input {
+	width: 100%;
+}
+
+.fc-remove {
+	color: #b32d2e;
+	font-size: 15px;
+	line-height: 1;
+}
+
+.fc-add-item {
+	margin-top: 2px;
+}
+
+.wp-list-table .column-company,
+.wp-list-table .column-email,
+.wp-list-table .column-phone,
+.wp-list-table .column-training {
+	width: 16%;
+}
